@@ -1,0 +1,20 @@
+body{
+    background: linear-gradient(skyblue,white);
+    text-align: center;
+}
+#in,#inc,#t{
+    color: rgb(4, 4, 3);
+    background-color: chartreuse;
+    height: 100px;
+    width: 200px;
+    border-radius: 20px;
+}
+#in{
+    margin: 100px;
+    background-color: brown;
+    margin-left: auto;
+    margin-right: auto;
+}
+#t{
+    background-color: deeppink;
+}
